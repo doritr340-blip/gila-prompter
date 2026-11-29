@@ -218,7 +218,7 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 };
-const K_TEXT = 'gp2.text', K_SET = 'gp1.settings', K_TIP = 'gp1.tip';
+const K_TEXT = 'gp3.text', K_SET = 'gp1.settings', K_TIP = 'gp1.tip';
 
 const ICON = {
   back: '<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
@@ -257,6 +257,7 @@ const DEFAULT_TEXT = [
   'אבל זוגיות טובה לאורך שנים היא שפה שלומדים לדבר, והכי נכון ללמוד אותה עוד לפני שמתחתנים, כשטוב לכם וקרוב לכם.',
   '',
   'איך מדברים על דברים מורכבים בלי להיסגר ובלי להתפוצץ?',
+  'איך שומרים על הזוגיות כשמגיע הילד הראשון ואתם הופכים למשפחה?',
   'איפה שמים את הגבול מול המשפחה המורחבת כדי לשמור עליכם במרכז?',
   'ואיך שומרים על פתיחות, אינטימיות ותשוקה גם כשהשגרה העמוסה נכנסת?',
   '',
